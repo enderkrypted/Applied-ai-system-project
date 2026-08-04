@@ -1,0 +1,24 @@
+flowchart TD
+    A[👤 Player] -->|Types a guess| B[Input Validator\nparse_guess]
+    B -->|Invalid input| C[❌ Show Error Message]
+    B -->|Valid number| D[Game Logic\ncheck_guess]
+    D -->|Compare guess to secret| E{Outcome}
+    E -->|Too High| F[📉 Show Go LOWER hint]
+    E -->|Too Low| G[📈 Show Go HIGHER hint]
+    E -->|Win| H[🎉 Show Win Message]
+    F --> I[Score Updater\nupdate_score]
+    G --> I
+    H --> I
+    I -->|Deduct or add points| J[Session State\nStreamlit]
+    J -->|Track attempts, score, history| K[Display Updated Game]
+    K -->|Next guess| A
+
+    L[🧪 Pytest Reliability Tester] -->|Runs 18 tests| M[test_logic_utils.py]
+    M -->|Tests parse_guess| B
+    M -->|Tests check_guess| D
+    M -->|Tests update_score| I
+    M -->|Tests get_range_for_difficulty| N[Difficulty Range\nget_range_for_difficulty]
+    N -->|Sets low and high| D
+
+    O[📋 Logger] -->|Records every guess and outcome| J
+    P[🛡️ Guardrails] -->|Catches bad input and out of range numbers| B

@@ -1,0 +1,1386 @@
+=== Glitchy Guesser Game Log ===
+Log started: 2026-08-03 23:53:38.504456
+========================================
+
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 15 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 3 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 12 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 18 | Outcome: Win | Score: 35
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  18
+  Total Attempts: 4
+  Final Outcome:  Won
+  Final Score:    35
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 53 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 24 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 2 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 45 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 70 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 25 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 83 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 14 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  6
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 60 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 161 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 83 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 153 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 89 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  17
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 10 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 2 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 18 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 14 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 11 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 18 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  8
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 38 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 57 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 78 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 36 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 60 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 27 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 47 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 37 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  10
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 174 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 24 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 39 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 36 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 145 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  55
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 1 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 17 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 8 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 9 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 6 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 13 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  5
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 11 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 88 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 88 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 53 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 51 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 7 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 23 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 53 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  91
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 30 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 70 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 8 | Outcome: Win | Score: 50
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  8
+  Total Attempts: 3
+  Final Outcome:  Won
+  Final Score:    50
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 2 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 7 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 19 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 1 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 5 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 7 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  16
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 91 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 98 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 62 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 26 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 59 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 61 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 60 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 47 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  20
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 3 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 39 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 151 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 168 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 149 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  95
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 11 | Outcome: Win | Score: 80
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  11
+  Total Attempts: 1
+  Final Outcome:  Won
+  Final Score:    80
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 65 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 38 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 94 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 70 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 86 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 34 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 16 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 82 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  61
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 135 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 83 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 148 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 128 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 115 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  145
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 19 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 3 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 8 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 20 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 11 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 14 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  4
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 3 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 27 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 7 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 8 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 98 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 94 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 25 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 56 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  1
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 138 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 157 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 92 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 149 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 83 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  9
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 3 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 13 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 14 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 16 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 12 | Outcome: Win | Score: 20
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  12
+  Total Attempts: 5
+  Final Outcome:  Won
+  Final Score:    20
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 49 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 49 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 38 | Outcome: Win | Score: 50
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  38
+  Total Attempts: 3
+  Final Outcome:  Won
+  Final Score:    50
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 168 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 70 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 145 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 83 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 60 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  72
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 16 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 4 | Outcome: Win | Score: 65
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  4
+  Total Attempts: 2
+  Final Outcome:  Won
+  Final Score:    65
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 69 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 67 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 41 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 99 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 97 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 18 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 46 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 86 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  24
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 80 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 56 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 74 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 90 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 195 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  134
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 17 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 11 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 17 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 17 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 14 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 15 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  20
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 71 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 47 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 10 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 38 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 95 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 100 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 26 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 4 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  35
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 95 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 41 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 6 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 19 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 13 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  93
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 19 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 8 | Outcome: Win | Score: 65
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  8
+  Total Attempts: 2
+  Final Outcome:  Won
+  Final Score:    65
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 21 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 64 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 98 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 70 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 30 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 21 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 79 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 74 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  24
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 191 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 86 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 77 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 174 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 1 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  196
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 15 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 17 | Outcome: Win | Score: 65
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  17
+  Total Attempts: 2
+  Final Outcome:  Won
+  Final Score:    65
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 34 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 30 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 1 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 1 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 66 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 85 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 4 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 26 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  35
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 57 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 152 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 179 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 100 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 76 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  38
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 8 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 7 | Outcome: Win | Score: 65
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  7
+  Total Attempts: 2
+  Final Outcome:  Won
+  Final Score:    65
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 76 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 14 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 60 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 82 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 71 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 66 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 23 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 88 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  8
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 107 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 86 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 61 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 73 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 5 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  156
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 20 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 19 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 3 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 20 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 7 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 7 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  5
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 17 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 16 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 80 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 38 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 1 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 76 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 10 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 100 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  96
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 22 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 24 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 193 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 42 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 181 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  1
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 11 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 9 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 1 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 2 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 15 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 7 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  10
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 54 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 39 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 62 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 85 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 9 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 3 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 78 | Outcome: Win | Score: -10
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  78
+  Total Attempts: 7
+  Final Outcome:  Won
+  Final Score:    -10
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 70 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 116 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 166 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 69 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 134 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  67
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 2 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 14 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 8 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 5 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 19 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 1 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  17
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 35 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 37 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 70 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 95 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 56 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 72 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 30 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 68 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  91
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 159 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 29 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 196 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 158 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 148 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  189
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 5 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 2 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 11 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 4 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 10 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 4 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  20
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 28 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 85 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 90 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 66 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 78 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 1 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 48 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 12 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  51
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 31 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 93 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 191 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 73 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 164 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  24
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 15 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 20 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 1 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 20 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 18 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 3 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  13
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 51 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 45 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 39 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 90 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 38 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 89 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 71 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 93 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  27
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 168 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 16 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 5 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 99 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 57 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  88
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 5 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 2 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 18 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 17 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 6 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 16 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  4
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 68 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 46 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 25 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 21 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 77 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 50 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 92 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 53 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  26
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 168 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 126 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 110 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 93 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 121 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  124
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 13 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 20 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 20 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 18 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 14 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 13 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  7
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 56 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 50 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 45 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 91 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 76 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 28 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 90 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 66 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  33
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 142 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 176 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 185 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 148 | Outcome: Win | Score: 35
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  148
+  Total Attempts: 4
+  Final Outcome:  Won
+  Final Score:    35
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 7 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 8 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 1 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 2 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 2 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 2 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  11
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 35 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 1 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 67 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 43 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 48 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 16 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 92 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 46 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  56
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 150 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 24 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 163 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 148 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 21 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  158
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 15 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 4 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 6 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 4 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 14 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 1 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  5
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 35 | Outcome: Win | Score: 80
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  35
+  Total Attempts: 1
+  Final Outcome:  Won
+  Final Score:    80
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 17 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 89 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 27 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 179 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 61 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  106
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 1 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 10 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 9 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 10 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 17 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 1 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  2
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 96 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 92 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 8 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 54 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 69 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 63 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 79 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 61 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  20
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 121 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 2 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 12 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 180 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 26 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  76
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 16 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 15 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 16 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 8 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 18 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 14 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  3
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 37 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 22 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 75 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 24 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 35 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 52 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 60 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 78 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  18
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 42 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 62 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 151 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 131 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 25 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  76
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 17 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 17 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 11 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 1 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 13 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 17 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  19
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 62 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 5 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 87 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 4 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 77 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 70 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 73 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 58 | Outcome: Win | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  58
+  Total Attempts: 8
+  Final Outcome:  Won
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 158 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 157 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 76 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 17 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 76 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  200
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 13 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 5 | Outcome: Win | Score: 65
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  5
+  Total Attempts: 2
+  Final Outcome:  Won
+  Final Score:    65
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 88 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 44 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 11 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 94 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 86 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 61 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 7 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 25 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  24
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 118 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 94 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 188 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 163 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 175 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  127
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 2 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 14 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 14 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 9 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 17 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 1 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  16
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 81 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 91 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 61 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 20 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 14 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 25 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 87 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 6 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  84
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 93 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 133 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 184 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 61 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 93 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  174
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 1 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 6 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 16 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 1 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 5 | Guess: 13 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 6 | Guess: 9 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  11
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 1 | Guess: 17 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 2 | Guess: 100 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 3 | Guess: 98 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 4 | Guess: 90 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 5 | Guess: 10 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 6 | Guess: 3 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 7 | Guess: 12 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:38] Difficulty: Normal | Attempt: 8 | Guess: 64 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  1
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 1 | Guess: 147 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 2 | Guess: 173 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 3 | Guess: 142 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 4 | Guess: 152 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:38] Difficulty: Hard | Attempt: 5 | Guess: 130 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:38] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  89
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 1 | Guess: 7 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 2 | Guess: 13 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 3 | Guess: 8 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:38] Difficulty: Easy | Attempt: 4 | Guess: 3 | Outcome: Win | Score: 35
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  3
+  Total Attempts: 4
+  Final Outcome:  Won
+  Final Score:    35
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 1 | Guess: 45 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 2 | Guess: 52 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 3 | Guess: 50 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 4 | Guess: 25 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 5 | Guess: 74 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 6 | Guess: 82 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 7 | Guess: 56 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 8 | Guess: 46 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  60
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 1 | Guess: 31 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 2 | Guess: 43 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 3 | Guess: 90 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 4 | Guess: 105 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 5 | Guess: 1 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  37
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 1 | Guess: 5 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 2 | Guess: 4 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 3 | Guess: 1 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 4 | Guess: 5 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 5 | Guess: 12 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 6 | Guess: 2 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  20
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 1 | Guess: 22 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 2 | Guess: 15 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 3 | Guess: 30 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 4 | Guess: 50 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 5 | Guess: 98 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 6 | Guess: 52 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 7 | Guess: 92 | Outcome: Too High | Score: -35
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 8 | Guess: 89 | Outcome: Too High | Score: -40
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  6
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 1 | Guess: 137 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 2 | Guess: 76 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 3 | Guess: 101 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 4 | Guess: 190 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 5 | Guess: 131 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  89
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 1 | Guess: 14 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 2 | Guess: 1 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 3 | Guess: 1 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 4 | Guess: 17 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 5 | Guess: 15 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 6 | Guess: 4 | Outcome: Too Low | Score: -30
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  7
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 1 | Guess: 22 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 2 | Guess: 62 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 3 | Guess: 12 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 4 | Guess: 59 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 5 | Guess: 46 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 6 | Guess: 43 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 7 | Guess: 10 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 8 | Guess: 35 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  60
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 1 | Guess: 121 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 2 | Guess: 179 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 3 | Guess: 174 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 4 | Guess: 40 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 5 | Guess: 110 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  22
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 1 | Guess: 4 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 2 | Guess: 14 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 3 | Guess: 20 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 4 | Guess: 15 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 5 | Guess: 19 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 6 | Guess: 18 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  13
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 1 | Guess: 45 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 2 | Guess: 50 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 3 | Guess: 28 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 4 | Guess: 25 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 5 | Guess: 8 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 6 | Guess: 17 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 7 | Guess: 33 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 8 | Guess: 27 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  70
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 1 | Guess: 97 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 2 | Guess: 149 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 3 | Guess: 116 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 4 | Guess: 65 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 5 | Guess: 171 | Outcome: Too High | Score: -25
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  36
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 1 | Guess: 7 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 2 | Guess: 5 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 3 | Guess: 18 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 4 | Guess: 8 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 5 | Guess: 14 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 6 | Guess: 4 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  3
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 1 | Guess: 94 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 2 | Guess: 30 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 3 | Guess: 47 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 4 | Guess: 4 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 5 | Guess: 82 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 6 | Guess: 88 | Outcome: Too Low | Score: -30
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 7 | Guess: 59 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 8 | Guess: 68 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  99
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 1 | Guess: 26 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 2 | Guess: 124 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 3 | Guess: 134 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 4 | Guess: 13 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 5 | Guess: 125 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  191
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 1 | Guess: 10 | Outcome: Win | Score: 80
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  10
+  Total Attempts: 1
+  Final Outcome:  Won
+  Final Score:    80
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 1 | Guess: 40 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 2 | Guess: 61 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 3 | Guess: 31 | Outcome: Too High | Score: -15
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 4 | Guess: 96 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 5 | Guess: 24 | Outcome: Too Low | Score: -25
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 6 | Guess: 96 | Outcome: Too High | Score: -30
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 7 | Guess: 4 | Outcome: Too Low | Score: -35
+[2026-08-03 23:53:39] Difficulty: Normal | Attempt: 8 | Guess: 23 | Outcome: Too Low | Score: -40
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  30
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -40
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 1 | Guess: 5 | Outcome: Too Low | Score: -5
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 2 | Guess: 114 | Outcome: Too Low | Score: -10
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 3 | Guess: 29 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 4 | Guess: 45 | Outcome: Too Low | Score: -20
+[2026-08-03 23:53:39] Difficulty: Hard | Attempt: 5 | Guess: 7 | Outcome: Too Low | Score: -25
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Hard
+  Secret Number:  160
+  Total Attempts: 5
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 1 | Guess: 16 | Outcome: Too High | Score: -5
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 2 | Guess: 14 | Outcome: Too High | Score: -10
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 3 | Guess: 1 | Outcome: Too Low | Score: -15
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 4 | Guess: 19 | Outcome: Too High | Score: -20
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 5 | Guess: 15 | Outcome: Too High | Score: -25
+[2026-08-03 23:53:39] Difficulty: Easy | Attempt: 6 | Guess: 12 | Outcome: Too High | Score: -30
+
+[2026-08-03 23:53:39] GAME OVER
+  Difficulty:     Easy
+  Secret Number:  6
+  Total Attempts: 6
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
