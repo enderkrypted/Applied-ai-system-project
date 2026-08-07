@@ -1,0 +1,43 @@
+=== Glitchy Guesser Game Log ===
+Log started: 2026-08-04 20:34:32.200292
+========================================
+
+[2026-08-04 20:34:47] ERROR: Guardrail triggered: Negative number entered (-500)
+[2026-08-04 20:34:51] ERROR: Guardrail triggered: Guess 500 is above maximum 20
+[2026-08-04 20:41:18] ERROR: Guardrail triggered: Guess 200 is above maximum 100
+[2026-08-04 20:41:40] Difficulty: Normal | Attempt: 3 | Guess: 9 | Outcome: Too Low | Score: -5
+[2026-08-04 20:41:53] ERROR: Guardrail triggered: Guess 999 is above maximum 100
+[2026-08-04 20:42:14] ERROR: Guardrail triggered: Guess 999 is above maximum 100
+[2026-08-04 20:42:30] ERROR: Invalid input: l
+[2026-08-04 20:42:35] Difficulty: Normal | Attempt: 4 | Guess: 99 | Outcome: Too High | Score: -5
+[2026-08-04 20:42:46] Difficulty: Normal | Attempt: 5 | Guess: 8 | Outcome: Too Low | Score: -10
+[2026-08-04 20:44:14] Difficulty: Normal | Attempt: 6 | Guess: 9 | Outcome: Too Low | Score: -15
+[2026-08-04 20:44:16] Difficulty: Normal | Attempt: 7 | Guess: 9 | Outcome: Too Low | Score: -20
+[2026-08-04 20:44:17] Difficulty: Normal | Attempt: 8 | Guess: 9 | Outcome: Too Low | Score: -25
+
+[2026-08-04 20:44:17] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  39
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -25
+  ------------------------------
+[2026-08-04 20:50:31] Difficulty: Normal | Attempt: 2 | Guess: 8 | Outcome: Too Low | Score: -5
+[2026-08-04 20:50:34] Difficulty: Normal | Attempt: 3 | Guess: 8 | Outcome: Too Low | Score: -10
+[2026-08-04 20:50:48] Difficulty: Normal | Attempt: 4 | Guess: 8 | Outcome: Too Low | Score: -15
+[2026-08-04 20:51:01] ERROR: Guardrail triggered: Negative number entered (-500)
+[2026-08-04 20:51:56] Difficulty: Normal | Attempt: 6 | Guess: 7 | Outcome: Too Low | Score: -20
+[2026-08-04 20:52:01] Difficulty: Normal | Attempt: 7 | Guess: 99 | Outcome: Too High | Score: -25
+[2026-08-04 20:52:05] Difficulty: Normal | Attempt: 8 | Guess: 99 | Outcome: Too High | Score: -30
+
+[2026-08-04 20:52:05] GAME OVER
+  Difficulty:     Normal
+  Secret Number:  74
+  Total Attempts: 8
+  Final Outcome:  Lost
+  Final Score:    -30
+  ------------------------------
+[2026-08-04 21:03:47] Difficulty: Normal | Attempt: 2 | Guess: 30 | Outcome: Too Low | Score: -5
+[2026-08-04 21:03:55] Difficulty: Normal | Attempt: 3 | Guess: 30 | Outcome: Too Low | Score: -10
+[2026-08-04 21:04:25] ERROR: Guardrail triggered: Guess 400 is above maximum 100
+[2026-08-04 21:04:31] ERROR: Guardrail triggered: Negative number entered (-100)
